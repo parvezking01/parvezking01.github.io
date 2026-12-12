@@ -1,6 +1,11 @@
 # Parvez Mashwani
 
-Junior full-stack developer and QA tester based in Afghanistan. I’m open to salaried roles, freelance projects and remote work. I work on backend features, databases and software testing at SG2 Technologies. I graduated from Kunduz University with a degree in Software Engineering in July 2026.
+**Software Developer | QA Engineer**  
+Afghanistan · Open to jobs, freelance projects and remote work.
+
+I'm a QA tester at SG2 Technologies, where I test a restaurant finance portal. I also built AfghanQuest, a travel and booking website for Afghanistan.
+
+I graduated from Kunduz University in July 2026 with a degree in Software Engineering.
 
 [LinkedIn](https://www.linkedin.com/in/parvez-mashwani-27567a396/) · [GitHub](https://github.com/parvezking01) · [Email](mailto:parvez.mashwani3@yahoo.com) · [Download my CV](assets/Parvez-Mashwani-CV.pdf)
 

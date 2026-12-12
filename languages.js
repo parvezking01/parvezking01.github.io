@@ -11,9 +11,9 @@ const messages = {
     "پرویز مشوانی، صفحهٔ اصلی"
   ],
   "title": [
-    "Parvez Mashwani — Junior Full-Stack Developer & QA Tester",
-    "پروېز مشواڼی — د فول‌سټک جونیئر پراختیاکوونکی او د سافټویر ازمویونکی",
-    "پرویز مشوانی — توسعه‌دهندهٔ جونیور فول‌استک و آزمایش‌کنندهٔ نرم‌افزار"
+    "Parvez Mashwani — Software Developer | QA Engineer",
+    "پروېز مشواڼی — د سافټویر پراختیاکوونکی | د کیفیت د تضمین انجنیر",
+    "پرویز مشوانی — توسعه‌دهندهٔ نرم‌افزار | انجنیر تضمین کیفیت"
   ],
   "nav": [
     "Main navigation",
@@ -96,14 +96,14 @@ const messages = {
     "پرویز مشوانی"
   ],
   "role": [
-    "Junior Full-Stack Developer & QA Tester",
-    "د فول‌سټک جونیئر پراختیاکوونکی او د سافټویر ازمویونکی",
-    "توسعه‌دهندهٔ جونیور فول‌استک و آزمایش‌کنندهٔ نرم‌افزار"
+    "Software Developer | QA Engineer",
+    "د سافټویر پراختیاکوونکی | د کیفیت د تضمین انجنیر",
+    "توسعه‌دهندهٔ نرم‌افزار | انجنیر تضمین کیفیت"
   ],
   "bio": [
-    "I build and test backend features for a restaurant finance portal at SG2 Technologies. I also built AfghanQuest, a travel and booking website for Afghanistan.",
-    "زه په SG2 Technologies کې د رستورانتونو د مالي پورټل لپاره د بک‌اېنډ برخې جوړوم او ازمېیم. ما د افغانستان د سفر او هوټلونو د ریزرف لپاره د افغان کوېسټ وېبپاڼه هم جوړه کړې ده.",
-    "در SG2 Technologies بخش‌های بک‌اند یک پورتال مالی رستورانت‌ها را می‌سازم و آزمایش می‌کنم. افغان کویست را هم برای گردشگری و رزرو هوتل در افغانستان ساخته‌ام."
+    "I'm a QA tester at SG2 Technologies, where I test a restaurant finance portal. I also built AfghanQuest, a travel and booking website for Afghanistan.",
+    "زه په SG2 Technologies کې د سافټویر ازمویونکی یم او هلته د رستورانتونو مالي پورټل ازمېیم. ما افغان کوېسټ هم جوړ کړی، چې په افغانستان کې د سفر او د هوټلونو د ریزرف لپاره یوه وېبپاڼه ده.",
+    "من در SG2 Technologies به عنوان آزمایش‌کنندهٔ نرم‌افزار کار می‌کنم و پورتال مالی رستورانت‌ها را آزمایش می‌کنم. افغان کویست را هم ساخته‌ام، وب‌سایتی برای گردشگری و رزرو هوتل در افغانستان."
   ],
   "availability": [
     "Open to jobs, freelance projects and remote work",
@@ -226,14 +226,14 @@ const messages = {
     "فبروری ۲۰۲۵ تا اکنون · از راه دور"
   ],
   "job": [
-    "Junior Backend & Database Engineer · QA Tester",
-    "د بک‌اېنډ او ډیټابېس جونیئر انجنیر او د سافټویر ازمویونکی",
-    "انجنیر جونیور بک‌اند و دیتابیس و آزمایش‌کنندهٔ نرم‌افزار"
+    "QA Tester",
+    "د سافټویر ازمویونکی",
+    "آزمایش‌کنندهٔ نرم‌افزار"
   ],
   "jobInfo": [
-    "I work on the backend and database for a financial portal for the Halal Munchies restaurant network in the US. I also test the software as part of the development team.",
-    "زه په امریکا کې د Halal Munchies د رستورانتونو د شبکې د مالي پورټل پر بک‌اېنډ او ډیټابېس کار کوم. د پراختیا له ډلې سره سافټویر هم ازمېیم.",
-    "روی بک‌اند و دیتابیس پورتال مالی شبکهٔ رستورانت‌های Halal Munchies در امریکا کار می‌کنم. در تیم توسعه، نرم‌افزار را نیز آزمایش می‌کنم."
+    "As part of the development team, I test the finance portal for Halal Munchies, a U.S. restaurant franchise.",
+    "زه د پراختیايي ډلې د غړي په توګه په امریکا کې د Halal Munchies د رستورانتونو د شبکې مالي پورټل ازمېیم.",
+    "به عنوان عضو تیم توسعه، پورتال مالی شبکهٔ رستورانت‌های Halal Munchies در امریکا را آزمایش می‌کنم."
   ],
   "then": [
     "Jul 2020 – Feb 2021",
@@ -464,5 +464,10 @@ const messages = {
     "Error",
     "تېروتنه",
     "خطا"
+  ],
+  "description": [
+    "Parvez Mashwani — Software Developer | QA Engineer. I test a restaurant finance portal at SG2 Technologies and built AfghanQuest, a travel website for Afghanistan.",
+    "پروېز مشواڼی — د سافټویر پراختیاکوونکی | د کیفیت د تضمین انجنیر. په SG2 Technologies کې مالي پورټل ازمېیم او د سفر لپاره مې افغان کوېسټ جوړ کړی دی.",
+    "پرویز مشوانی — توسعه‌دهندهٔ نرم‌افزار | انجنیر تضمین کیفیت. در SG2 Technologies پورتال مالی رستورانت‌ها را آزمایش می‌کنم و وب‌سایت گردشگری افغان کویست را ساخته‌ام."
   ]
 };

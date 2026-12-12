@@ -149,6 +149,7 @@ function changeLanguage(code) {
   document.documentElement.lang=languageNames[lang];
   document.documentElement.dir=lang==='en'?'ltr':'rtl';
   $('#language').value=lang;
+  $('meta[name="description"]').setAttribute('content',t('description'));
   for(const node of $$('[data-i]')) node.textContent=t(node.dataset.i);
   for(const attr of ['aria-label','placeholder','alt']) {
     for(const node of $$('[data-'+attr+']')) node.setAttribute(attr,t(node.getAttribute('data-'+attr)));
